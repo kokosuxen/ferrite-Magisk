@@ -1,2 +1,0 @@
-# Excessive obfuscation
--flattenpackagehierarchy
